@@ -1,0 +1,727 @@
+{
+  "id": "02-ai-infra-market-view-optical.json",
+  "mode": "redesign",
+  "sourceImages": [],
+  "analyzedAt": "2026-12-04T21:20:42.482Z",
+  "contentType": "table",
+  "tableSubType": "financial",
+  "stylePreset": "toss-clean",
+  "preserveIntent": {
+    "originalTitle": "마켓 뷰",
+    "originalMessage": "InvestingPro 마켓 뷰 워치리스트의 종목 비교",
+    "preservedElements": [
+      "두 캡처의 25개 티커",
+      "현재가·오늘 등락·1개월/1년 수익률·52주 고점·목표가/여력·EPS·Fwd P/E·시총"
+    ],
+    "changedElements": [
+      "필터·체크박스·빈 상단 영역 제거",
+      "25개 종목을 7·9·9개 16:9 표로 분할",
+      "오늘 등락률을 티커 옆 신호 배지로 이동",
+      "40의 규칙·PEG·베타는 CSV에 보존",
+      "소수점 아래를 PNG에서 버리고 CSV에 원문 보존"
+    ],
+    "dataFidelity": "authenticated-InvestingPro-Market-View-25-rows-CY2026-CY2027-as-of-2026-12-04-close",
+    "notes": "인증 InvestingPro 인증 묶음 조회의 25개 행. EPS 성장률은 양수 CY2026/CY2027 EPS로 계산하고 Fwd P/E는 종가/CY2027 EPS로 계산. FY 원자료와 40의 규칙·PEG·베타는 CSV 및 캡처에 보존."
+  },
+  "allowedTransformations": [
+    "adjust-layout",
+    "adjust-density",
+    "adjust-labels",
+    "adjust-colors",
+    "group-rows",
+    "remove-filter-ui",
+    "add-korean-aliases"
+  ],
+  "qualityChecks": [
+    {
+      "id": "pro-25-rows",
+      "label": "InvestingPro 인증 행",
+      "status": "pass",
+      "detail": "인증 묶음 조회에서 25개 티커를 관찰",
+      "checkedAt": "2026-12-04T21:20:42.482Z"
+    },
+    {
+      "id": "market-close-date",
+      "label": "미국장 기준일",
+      "status": "pass",
+      "detail": "2026-12-04 정규장 마감",
+      "checkedAt": "2026-12-04T21:20:42.482Z"
+    }
+  ],
+  "structure": {
+    "title": "AI 인프라 마켓 뷰 · CY2026/2027 · 2/3",
+    "subtitle": "",
+    "source": "investing pro"
+  },
+  "exportOptions": {
+    "canvasHeight": 540,
+    "backgroundColor": "#FFFFFF",
+    "frameStyle": "none",
+    "contentBorder": false,
+    "headerVariant": "stacked",
+    "squareEdges": true,
+    "headerPadding": "6px 18px 0",
+    "contentPadding": "0 3px 0",
+    "sourcePadding": "0 18px 3px",
+    "titleFontSize": 25,
+    "subtitleFontSize": 13,
+    "subtitleFontWeight": 300,
+    "sourceFontSize": 12,
+    "fontFamily": "Paperlogy, var(--font-noto-sans-kr), \"Noto Sans KR\", ui-sans-serif, system-ui, sans-serif",
+    "titleFontFamily": "Paperlogy, var(--font-noto-sans-kr), \"Noto Sans KR\", ui-sans-serif, system-ui, sans-serif",
+    "accentColor": "#101828",
+    "headerCopySingleLine": true
+  },
+  "tableData": {
+    "columns": [
+      {
+        "key": "ticker",
+        "label": "티커 · 오늘",
+        "dataType": "text",
+        "width": "17%",
+        "align": "left",
+        "isRowHeader": true
+      },
+      {
+        "key": "keyword",
+        "label": "핵심 분류",
+        "dataType": "text",
+        "width": "13%",
+        "align": "left"
+      },
+      {
+        "key": "current",
+        "label": "현재가",
+        "dataType": "number",
+        "width": "8%",
+        "align": "right"
+      },
+      {
+        "key": "m1",
+        "label": "1개월\n수익률",
+        "dataType": "number",
+        "width": "8%",
+        "align": "right"
+      },
+      {
+        "key": "y1",
+        "label": "1년\n수익률",
+        "dataType": "number",
+        "width": "9%",
+        "align": "right"
+      },
+      {
+        "key": "high52",
+        "label": "52주 고점\n대비",
+        "dataType": "number",
+        "width": "8%",
+        "align": "right"
+      },
+      {
+        "key": "target",
+        "label": "목표가\n여력",
+        "dataType": "number",
+        "width": "12%",
+        "align": "right"
+      },
+      {
+        "key": "eps",
+        "label": "EPS\n성장",
+        "dataType": "number",
+        "width": "9%",
+        "align": "right"
+      },
+      {
+        "key": "pe",
+        "label": "Fwd\nP/E",
+        "dataType": "number",
+        "width": "7%",
+        "align": "right"
+      },
+      {
+        "key": "marketCap",
+        "label": "시총\n($B)",
+        "dataType": "number",
+        "width": "9%",
+        "align": "right"
+      }
+    ],
+    "rows": [
+      {
+        "rowType": "header",
+        "cells": {
+          "ticker": {
+            "value": "광통신·AI 연결",
+            "displayValue": "광통신·AI 연결"
+          }
+        }
+      },
+      {
+        "rowType": "data",
+        "cells": {
+          "ticker": {
+            "value": "COHR",
+            "displayValue": "COHR\n코히런트",
+            "sideValue": {
+              "displayValue": "-9.55%↓",
+              "color": "#FFFFFF",
+              "background": "#2563EB",
+              "padding": "1px 5px",
+              "borderRadius": "999px",
+              "fontSize": "10px",
+              "fontWeight": 900
+            }
+          },
+          "keyword": {
+            "value": "광통신 부품",
+            "displayValue": "광통신 부품"
+          },
+          "current": {
+            "value": "244.26",
+            "displayValue": "244"
+          },
+          "m1": {
+            "value": "38.41816597467835%",
+            "displayValue": "38%"
+          },
+          "y1": {
+            "value": "52.263884973216804%",
+            "displayValue": "52%"
+          },
+          "high52": {
+            "value": "-",
+            "displayValue": "-",
+            "highlight": "muted"
+          },
+          "target": {
+            "value": 367.11849,
+            "displayValue": "367\n50%",
+            "highlight": "positive"
+          },
+          "eps": {
+            "value": 70.90151654910828,
+            "displayValue": "70%"
+          },
+          "pe": {
+            "value": 18.700017302071196,
+            "displayValue": "18x"
+          },
+          "marketCap": {
+            "value": "53.186718975999995 B",
+            "displayValue": "53"
+          }
+        }
+      },
+      {
+        "rowType": "data",
+        "cells": {
+          "ticker": {
+            "value": "VIAV",
+            "displayValue": "VIAV\n비아비",
+            "sideValue": {
+              "displayValue": "-6.27%↓",
+              "color": "#FFFFFF",
+              "background": "#2563EB",
+              "padding": "1px 5px",
+              "borderRadius": "999px",
+              "fontSize": "10px",
+              "fontWeight": 900
+            }
+          },
+          "keyword": {
+            "value": "광통신 테스트",
+            "displayValue": "광통신 테스트"
+          },
+          "current": {
+            "value": "30.95",
+            "displayValue": "30"
+          },
+          "m1": {
+            "value": "12.38938053097345%",
+            "displayValue": "12%"
+          },
+          "y1": {
+            "value": "88.68571428571428%",
+            "displayValue": "88%"
+          },
+          "high52": {
+            "value": "51.2162833029952%",
+            "displayValue": "51%"
+          },
+          "target": {
+            "value": 56,
+            "displayValue": "56\n80%",
+            "highlight": "positive"
+          },
+          "eps": {
+            "value": 36.780389151980295,
+            "displayValue": "36%"
+          },
+          "pe": {
+            "value": 14.211654934589653,
+            "displayValue": "14x"
+          },
+          "marketCap": {
+            "value": "8.120348468 B",
+            "displayValue": "8"
+          }
+        }
+      },
+      {
+        "rowType": "data",
+        "cells": {
+          "ticker": {
+            "value": "AAOI",
+            "displayValue": "AAOI\n어플라이드 옵토",
+            "sideValue": {
+              "displayValue": "-10.24%↓",
+              "color": "#FFFFFF",
+              "background": "#2563EB",
+              "padding": "1px 5px",
+              "borderRadius": "999px",
+              "fontSize": "10px",
+              "fontWeight": 900
+            }
+          },
+          "keyword": {
+            "value": "광모듈 부품",
+            "displayValue": "광모듈 부품"
+          },
+          "current": {
+            "value": "39.25",
+            "displayValue": "39"
+          },
+          "m1": {
+            "value": "-26.218997806647547%",
+            "displayValue": "-26%",
+            "highlight": "negative"
+          },
+          "y1": {
+            "value": "66.65396341463415%",
+            "displayValue": "66%"
+          },
+          "high52": {
+            "value": "16.79719262207387%",
+            "displayValue": "16%"
+          },
+          "target": {
+            "value": 109,
+            "displayValue": "109\n177%",
+            "highlight": "positive"
+          },
+          "eps": {
+            "value": 383.45323741007195,
+            "displayValue": "383%"
+          },
+          "pe": {
+            "value": 11.681547619047619,
+            "displayValue": "11x"
+          },
+          "marketCap": {
+            "value": "3.96940411 B",
+            "displayValue": "3"
+          }
+        }
+      },
+      {
+        "rowType": "data",
+        "cells": {
+          "ticker": {
+            "value": "ALAB",
+            "displayValue": "ALAB\n아스테라 랩스",
+            "sideValue": {
+              "displayValue": "-7.39%↓",
+              "color": "#FFFFFF",
+              "background": "#2563EB",
+              "padding": "1px 5px",
+              "borderRadius": "999px",
+              "fontSize": "10px",
+              "fontWeight": 900
+            }
+          },
+          "keyword": {
+            "value": "AI 연결 칩",
+            "displayValue": "AI 연결 칩"
+          },
+          "current": {
+            "value": "201.43",
+            "displayValue": "201"
+          },
+          "m1": {
+            "value": "-2.584314954987235%",
+            "displayValue": "-2%",
+            "highlight": "negative"
+          },
+          "y1": {
+            "value": "42.6135991082552%",
+            "displayValue": "42%"
+          },
+          "high52": {
+            "value": "40.32794105870105%",
+            "displayValue": "40%"
+          },
+          "target": {
+            "value": 338.86796,
+            "displayValue": "338\n68%",
+            "highlight": "positive"
+          },
+          "eps": {
+            "value": 65.1988130563798,
+            "displayValue": "65%"
+          },
+          "pe": {
+            "value": 27.831971879248787,
+            "displayValue": "27x"
+          },
+          "marketCap": {
+            "value": "38.015101312 B",
+            "displayValue": "38"
+          }
+        }
+      },
+      {
+        "rowType": "data",
+        "cells": {
+          "ticker": {
+            "value": "CRDO",
+            "displayValue": "CRDO\n크레도 테크",
+            "sideValue": {
+              "displayValue": "-9.95%↓",
+              "color": "#FFFFFF",
+              "background": "#2563EB",
+              "padding": "1px 5px",
+              "borderRadius": "999px",
+              "fontSize": "10px",
+              "fontWeight": 900
+            }
+          },
+          "keyword": {
+            "value": "AI 연결 칩",
+            "displayValue": "AI 연결 칩"
+          },
+          "current": {
+            "value": "102.25",
+            "displayValue": "102"
+          },
+          "m1": {
+            "value": "-16.813186813186814%",
+            "displayValue": "-16%",
+            "highlight": "negative"
+          },
+          "y1": {
+            "value": "-37.237453017908464%",
+            "displayValue": "-37%",
+            "highlight": "negative"
+          },
+          "high52": {
+            "value": "33.125992159911874%",
+            "displayValue": "33%"
+          },
+          "target": {
+            "value": 213.098,
+            "displayValue": "213\n108%",
+            "highlight": "positive"
+          },
+          "eps": {
+            "value": 73.38637991756092,
+            "displayValue": "73%"
+          },
+          "pe": {
+            "value": 11.05920704674286,
+            "displayValue": "11x"
+          },
+          "marketCap": {
+            "value": "21.471392966 B",
+            "displayValue": "21"
+          }
+        }
+      },
+      {
+        "rowType": "data",
+        "cells": {
+          "ticker": {
+            "value": "MRVL",
+            "displayValue": "MRVL\n마벨",
+            "sideValue": {
+              "displayValue": "-5.91%↓",
+              "color": "#FFFFFF",
+              "background": "#2563EB",
+              "padding": "1px 5px",
+              "borderRadius": "999px",
+              "fontSize": "10px",
+              "fontWeight": 900
+            }
+          },
+          "keyword": {
+            "value": "AI 네트워크",
+            "displayValue": "AI 네트워크"
+          },
+          "current": {
+            "value": "151.91",
+            "displayValue": "151"
+          },
+          "m1": {
+            "value": "1.03254067584481%",
+            "displayValue": "1%"
+          },
+          "y1": {
+            "value": "64.70337368862654%",
+            "displayValue": "64%"
+          },
+          "high52": {
+            "value": "46.05007881653935%",
+            "displayValue": "46%"
+          },
+          "target": {
+            "value": 256.04711,
+            "displayValue": "256\n68%",
+            "highlight": "positive"
+          },
+          "eps": {
+            "value": 104.19224157676408,
+            "displayValue": "104%"
+          },
+          "pe": {
+            "value": 17.212154448238902,
+            "displayValue": "17x"
+          },
+          "marketCap": {
+            "value": "141.78539 B",
+            "displayValue": "141"
+          }
+        }
+      },
+      {
+        "rowType": "header",
+        "cells": {
+          "ticker": {
+            "value": "반도체 장비·파운드리",
+            "displayValue": "반도체 장비·파운드리"
+          }
+        }
+      },
+      {
+        "rowType": "data",
+        "cells": {
+          "ticker": {
+            "value": "AEHR",
+            "displayValue": "AEHR\n에어 테스트",
+            "sideValue": {
+              "displayValue": "-10.06%↓",
+              "color": "#FFFFFF",
+              "background": "#2563EB",
+              "padding": "1px 5px",
+              "borderRadius": "999px",
+              "fontSize": "10px",
+              "fontWeight": 900
+            }
+          },
+          "keyword": {
+            "value": "반도체 테스트",
+            "displayValue": "반도체 테스트"
+          },
+          "current": {
+            "value": "51.43",
+            "displayValue": "51"
+          },
+          "m1": {
+            "value": "-6.01577909270217%",
+            "displayValue": "-6%",
+            "highlight": "negative"
+          },
+          "y1": {
+            "value": "124.23529411764707%",
+            "displayValue": "124%"
+          },
+          "high52": {
+            "value": "34.89145183175034%",
+            "displayValue": "34%"
+          },
+          "target": {
+            "value": 117,
+            "displayValue": "117\n127%",
+            "highlight": "positive"
+          },
+          "eps": {
+            "value": null,
+            "displayValue": "NM",
+            "highlight": "muted"
+          },
+          "pe": {
+            "value": 42.46903385631709,
+            "displayValue": "42x"
+          },
+          "marketCap": {
+            "value": "1.875206149 B",
+            "displayValue": "1"
+          }
+        }
+      },
+      {
+        "rowType": "data",
+        "cells": {
+          "ticker": {
+            "value": "MKSI",
+            "displayValue": "MKSI\nMKS 인스트",
+            "sideValue": {
+              "displayValue": "-6.47%↓",
+              "color": "#FFFFFF",
+              "background": "#2563EB",
+              "padding": "1px 5px",
+              "borderRadius": "999px",
+              "fontSize": "10px",
+              "fontWeight": 900
+            }
+          },
+          "keyword": {
+            "value": "반도체 장비",
+            "displayValue": "반도체 장비"
+          },
+          "current": {
+            "value": "208.82",
+            "displayValue": "208"
+          },
+          "m1": {
+            "value": "14.67675304338111%",
+            "displayValue": "14%"
+          },
+          "y1": {
+            "value": "37.22396330187236%",
+            "displayValue": "37%"
+          },
+          "high52": {
+            "value": "46.65117733792056%",
+            "displayValue": "46%"
+          },
+          "target": {
+            "value": 337.71429,
+            "displayValue": "337\n61%",
+            "highlight": "positive"
+          },
+          "eps": {
+            "value": 33.592523666963345,
+            "displayValue": "33%"
+          },
+          "pe": {
+            "value": 10.539629856194265,
+            "displayValue": "10x"
+          },
+          "marketCap": {
+            "value": "15.097623453 B",
+            "displayValue": "15"
+          }
+        }
+      },
+      {
+        "rowType": "data",
+        "cells": {
+          "ticker": {
+            "value": "TSEM",
+            "displayValue": "TSEM\n타워 세미",
+            "sideValue": {
+              "displayValue": "-8.25%↓",
+              "color": "#FFFFFF",
+              "background": "#2563EB",
+              "padding": "1px 5px",
+              "borderRadius": "999px",
+              "fontSize": "10px",
+              "fontWeight": 900
+            }
+          },
+          "keyword": {
+            "value": "파운드리",
+            "displayValue": "파운드리"
+          },
+          "current": {
+            "value": "133.15",
+            "displayValue": "133"
+          },
+          "m1": {
+            "value": "-2.4731182795698925%",
+            "displayValue": "-2%",
+            "highlight": "negative"
+          },
+          "y1": {
+            "value": "26.11453897627531%",
+            "displayValue": "26%"
+          },
+          "high52": {
+            "value": "41.61717822091642%",
+            "displayValue": "41%"
+          },
+          "target": {
+            "value": 267.3122,
+            "displayValue": "267\n100%",
+            "highlight": "positive"
+          },
+          "eps": {
+            "value": 72.21503705415758,
+            "displayValue": "72%"
+          },
+          "pe": {
+            "value": 19.01051110647885,
+            "displayValue": "19x"
+          },
+          "marketCap": {
+            "value": "16.461058249 B",
+            "displayValue": "16"
+          }
+        }
+      }
+    ],
+    "hasTotalRow": false,
+    "visualOptions": {
+      "rowHeight": 35,
+      "cellPadding": "1px 4px",
+      "lineHeight": 0.92,
+      "zebraStripe": false,
+      "zebraOpacity": 0,
+      "fontFamily": "Paperlogy, var(--font-noto-sans-kr), \"Noto Sans KR\", ui-sans-serif, system-ui, sans-serif",
+      "highlightMode": "text",
+      "fontSize": {
+        "header": "13px",
+        "body": "16px",
+        "total": "17px",
+        "badge": "11px",
+        "unit": "12px",
+        "groupHeader": "12px"
+      },
+      "fitRowsToCanvas": false,
+      "minRowHeight": 29,
+      "maxRowHeight": 44
+    }
+  },
+  "narrative": {
+    "headMessage": "AI 인프라 마켓 뷰 · CY2026/2027 · 2/3",
+    "subMessage": "한국 생성 2026.12.05 · 미국장 종가 2026.12.04 · EPS CY2026/CY2027",
+    "headline": "AI 인프라 마켓 뷰 · CY2026/2027 · 2/3",
+    "summary": "인증 InvestingPro에서 새로 조회한 25종목을 종가와 달력연도 EPS 기준으로 비교한다.",
+    "story": "종목·목표가·수익률·EPS 성장·밸류에이션을 사업군별로 비교한다.",
+    "keyTakeaways": [
+      "오늘 등락은 티커 옆 배지로 표시",
+      "EPS 성장과 Fwd P/E는 CY2026/CY2027 기준",
+      "40의 규칙·PEG·베타는 CSV에 보존"
+    ],
+    "viewerAction": "사업군별로 52주 고점 대비, 목표가 여력, EPS 성장, Fwd P/E, 시총을 비교한다."
+  },
+  "emphasis": {
+    "focusPoint": {
+      "displayText": "목표가 여력·EPS·밸류에이션",
+      "reason": "compact v3 기본 비교 축"
+    },
+    "colorStrategy": {
+      "primary": "#0064FF",
+      "secondary": [
+        "#8B95A1",
+        "#D1D6DB"
+      ],
+      "positive": "#D92D20",
+      "negative": "#2563EB",
+      "accent": "#0064FF",
+      "backgroundTone": "light"
+    },
+    "densityLevel": "compact",
+    "highlightCells": []
+  },
+  "sourceImage": null
+}
